@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Abdul Ghafoor Chappal Maker (React + Vite)
 
 ## Deploy without installing anything
@@ -24,3 +25,7 @@ After any change run `npm run build` again and upload the new `dist`.
 ## Note
 Orders are sent as WhatsApp messages. There is no online payment or order database.
 The extra product colours are digital previews made from the shop's photos.
+=======
+# Abdul-Ghafoor-Chappals
+Abdul Ghafoor Chappals is a premium footwear brand celebrating traditional craftsmanship. This modern e-commerce website showcases handmade Chappals, quality materials, timeless designs, and an elegant shopping experience, connecting customers with authentic traditional footwear.
+>>>>>>> 6d963f202209f3934397c8e08562f9772f8fe649
